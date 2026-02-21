@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Collapsing Header -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:fitsSystemWindows="true"
+        android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsing_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:contentScrim="?attr/colorPrimary"
+            app:expandedTitleGravity="bottom|start"
+            app:expandedTitleMarginStart="16dp"
+            app:expandedTitleMarginBottom="32dp"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed|snap"
+            tools:ignore="ExtraText">
+
+            <!-- Background image or gradient -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_admin_panel_settings_24"/>   <!-- add a nice gradient/admin bg image -->
+            android:fitsSystemWindows="true"
+            app:layout_collapseMode="parallax" />
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="pin"
+                app:popupTheme="@style/ThemeOverlay.MaterialComponents.Light" />
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Main content with scroll -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Quick stats row (optional but looks very admin-like) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="24dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.MaterialComponents.CardView.Elevated"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:gravity="center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1,248"
+                            android:textSize="28sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/colorPrimary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Active Users"
+                            android:textSize="14sp"
+                            android:textColor="?android:attr/textColorSecondary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.MaterialComponents.CardView.Elevated"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:gravity="center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="47"
+                            android:textSize="28sp"
+                            android:textStyle="bold"
+                            android:textColor="?attr/colorSecondary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pending Issues"
+                            android:textSize="14sp"
+                            android:textColor="?android:attr/textColorSecondary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Main Action Grid -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="4"
+                android:alignmentMode="alignMargins"
+                android:columnOrderPreserved="false"
+                android:horizontalSpacing="12dp"
+                android:verticalSpacing="12dp">
+
+                <!-- Existing cards (improved styling) -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardUserManagement"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_users"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="User Management"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardIssueModeration"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_moderate"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Issue Moderation"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardDonationMonitoring"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_donations"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Donation Monitoring"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardAnalytics"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_analytics"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Analytics &amp; Reports"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardAnnouncements"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_announcement"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Announcements"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- === NEW ADMIN CARDS (very useful for admin role) === -->
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardSponsorshipApproval"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/outline_chess_queen_24"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Sponsorship Approval"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardVolunteerManagement"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/ic_volunteer"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Volunteer Oversight"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardFeedbackReview"
+                    style="@style/AdminCardStyle"
+                    android:layout_columnWeight="1"
+                    android:layout_columnSpan="2"
+                    android:layout_gravity="fill_horizontal">
+
+                    <LinearLayout style="@style/AdminCardInner">
+                        <ImageView
+                            android:src="@drawable/outline_back_hand_24"
+                            style="@style/AdminCardIcon" />
+                        <TextView
+                            android:text="Feedback &amp; Support Tickets"
+                            style="@style/AdminCardTitle" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </GridLayout>
+
+            <!-- Extra bottom spacing -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

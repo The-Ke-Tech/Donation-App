@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Tujenge Jamii</string>
+
+
+    <string-array name="issue_categories">
+        <item>Infrastructure</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Food</item>
+        <item>Clothing</item>
+        <item>Other</item>
+    </string-array>
+</resources>

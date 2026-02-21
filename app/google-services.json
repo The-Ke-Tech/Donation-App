@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192234768453",
+    "project_id": "tujenge-jamii",
+    "storage_bucket": "tujenge-jamii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192234768453:android:589993cf4eead5a2607b2c",
+        "android_client_info": {
+          "package_name": "com.nathan.tujengejamii"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOneBQ6ERHNZazLK6AdkQpeCR2Vlb91FE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color -->
+    <color name="colorPrimary">#2E7D32</color>          <!-- Dark Green -->
+    <color name="colorPrimaryDark">#1B5E20</color>       <!-- Darker Green for status bar -->
+    <color name="colorAccent">#FF8F00</color>            <!-- Amber accent for highlights -->
+
+    <!-- Additional useful colors -->
+    <color name="colorPrimaryLight">#60AD5E</color>      <!-- Light green for backgrounds -->
+    <color name="colorError">#D32F2F</color>             <!-- Red for errors -->
+    <color name="colorSuccess">#388E3C</color>           <!-- Green for success messages -->
+    <color name="colorWarning">#FFA000</color>           <!-- Amber for warnings -->
+    <color name="colorInfo">#1976D2</color>              <!-- Blue for info -->
+
+    <!-- Text colors -->
+    <color name="textColorPrimary">#212121</color>       <!-- Almost black -->
+    <color name="textColorSecondary">#757575</color>     <!-- Medium grey -->
+    <color name="textColorHint">#9E9E9E</color>          <!-- Light grey for hints -->
+
+    <!-- Background colors -->
+    <color name="windowBackground">#F5F5F5</color>       <!-- Light grey background -->
+    <color name="cardBackground">#FFFFFF</color>         <!-- White for cards -->
+
+    <!-- Status colors for issues (examples) -->
+    <color name="statusPending">#FFA000</color>          <!-- Amber -->
+    <color name="statusApproved">#388E3C</color>         <!-- Green -->
+    <color name="statusRejected">#D32F2F</color>         <!-- Red -->
+    <color name="statusInProgress">#1976D2</color>       <!-- Blue -->
+    <color name="statusCompleted">#2E7D32</color>
+
+
+    <!-- Primary palette -->
+
+    <!-- Secondary palette -->
+    <color name="colorSecondary">#009688</color>        <!-- Teal -->
+    <color name="colorSecondaryLight">#B2DFDB</color>
+
+    <!-- Accent / highlights -->
+            <!-- Pink accent -->
+    <color name="colorAccentLight">#FFCDD2</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#F5F5F5</color>       <!-- Very light gray -->
+    <color name="colorBackgroundLight">#FAFAFA</color>  <!-- Almost white -->
+    <color name="colorBackgroundDark">#263238</color>   <!-- Dark slate -->
+
+
+    <color name="colorTextSecondary">#757575</color>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TujengeJamii">
+        <activity android:name=".activities.LeaderDashboardActivity"/>
+        <activity android:name=".MainActivity"/>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".activities.CitizenDashboardActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".activities.NGODashboardActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".activities.UserManagementActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+
+        <activity android:name=".activities.ReportIssueActivity" />
+        <activity android:name=".activities.DonationActivity" />
+        <activity android:name=".activities.VolunteerActivity" />
+        <activity android:name=".activities.AnnouncementsActivity" />
+        <activity android:name=".activities.SponsorProjectActivity" />
+        <activity android:name=".activities.ProofUploadActivity" />
+        <activity android:name=".activities.PostAnnouncementActivity" />
+
+
+        <activity android:name=".activities.VerifyIssuesActivity" />
+        <activity android:name=".activities.EmergencyIssuesActivity" />
+        <activity android:name=".activities.LeaderAnnouncementsActivity" />
+
+        <activity
+            android:name=".activities.IssueModerationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.DonationMonitoringActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.AnalyticsDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.AdminAnnouncementsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.SponsorshipApprovalActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.VolunteerManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+            android:name=".activities.FeedbackReviewActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TujengeJamii" />
+
+        <activity
+
+
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
